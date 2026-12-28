@@ -105,3 +105,12 @@ If you find this project useful, consider supporting its development:
 ## License
 
 Released under the [MIT License](LICENSE).
+
+
+## Project completion
+
+**MVP: 100% (3/3)** · **Overall: 75% (3/4)** — milestone-based estimate, 2026-12-28.
+
+For the documented single-account personal-use MVP, Spotify sign-in, protected routes, and listening insights are implemented. Remaining: broader user/session and deployment verification. The live demo is gated; this estimate does not imply public access is available.
+
+Milestones are equally weighted; this is an evidence-based scope snapshot, not a time estimate or certification of untested functionality.

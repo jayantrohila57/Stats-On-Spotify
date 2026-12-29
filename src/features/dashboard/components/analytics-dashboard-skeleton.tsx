@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { PageContainer } from "@/components/layout/page-container";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import {
-  HeaderAccountButtonPlaceholder,
+  HeaderControlsPlaceholder,
   MobileSectionNavPlaceholder,
   PeriodFilterBarPlaceholder,
 } from "@/features/dashboard/components/analytics/loading-chrome-placeholders";
@@ -70,7 +70,7 @@ export function AnalyticsDashboardSkeleton() {
             <Skeleton className="h-4 w-36" />
             <Skeleton className="h-3 w-56 max-w-full" />
           </div>
-          <HeaderAccountButtonPlaceholder />
+          <HeaderControlsPlaceholder />
         </PageContainer>
       </header>
 

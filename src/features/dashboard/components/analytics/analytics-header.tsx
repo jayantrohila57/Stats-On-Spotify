@@ -13,6 +13,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { PageContainer } from "@/components/layout/page-container";
+import { HEADER_ACCOUNT_BUTTON_CLASS, HEADER_ACCOUNT_NAME_CLASS, HEADER_CONNECTION_CLASS } from "@/lib/ui/layout-classes";
 import { cn } from "@/lib/utils";
 
 type AnalyticsHeaderProps = {
@@ -35,7 +36,8 @@ export function AnalyticsHeader({ profile, profileLoading }: AnalyticsHeaderProp
         <div className="flex shrink-0 items-center gap-3">
           <div
             className={cn(
-              "hidden items-center gap-1.5 text-xs text-muted-foreground sm:flex",
+              HEADER_CONNECTION_CLASS,
+              "text-xs text-muted-foreground",
               connected && "text-foreground/80",
             )}
             title="Spotify connection"
@@ -47,13 +49,13 @@ export function AnalyticsHeader({ profile, profileLoading }: AnalyticsHeaderProp
             <DropdownMenuTrigger asChild>
               <button
                 type="button"
-                className="flex items-center gap-2 rounded-md border border-border bg-card px-2 py-1.5 text-left transition-colors hover:bg-muted/50"
+                className={cn(HEADER_ACCOUNT_BUTTON_CLASS, "text-left transition-colors hover:bg-muted/50")}
               >
                 <Avatar className="size-7">
                   <AvatarImage src={session?.user?.image ?? profile?.images[0]?.url ?? undefined} alt={displayName} />
                   <AvatarFallback className="text-xs">{displayName.slice(0, 1).toUpperCase()}</AvatarFallback>
                 </Avatar>
-                <span className="hidden max-w-[120px] truncate text-xs font-medium md:inline">{displayName}</span>
+                <span className={cn(HEADER_ACCOUNT_NAME_CLASS, "truncate text-xs font-medium")}>{displayName}</span>
                 <ChevronDown className="size-3.5 text-muted-foreground" />
               </button>
             </DropdownMenuTrigger>

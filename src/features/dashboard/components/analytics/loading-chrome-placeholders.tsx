@@ -2,7 +2,12 @@
 
 import { ANALYTICS_PERIODS } from "@/lib/spotify/period";
 import { PageContainer } from "@/components/layout/page-container";
-import { SEGMENTED_CONTROL_CLASS } from "@/lib/ui/layout-classes";
+import {
+  HEADER_ACCOUNT_BUTTON_CLASS,
+  HEADER_ACCOUNT_NAME_CLASS,
+  HEADER_CONNECTION_CLASS,
+  SEGMENTED_CONTROL_CLASS,
+} from "@/lib/ui/layout-classes";
 import { DASHBOARD_SECTIONS } from "@/features/dashboard/components/analytics/dashboard-section-nav";
 import { cn } from "@/lib/utils";
 
@@ -55,15 +60,15 @@ export function MobileSectionNavPlaceholder({ className }: { className?: string 
   );
 }
 
-/** Matches loaded header account control: border, px-2 py-1.5, size-7 avatar + chevron gap. */
-export function HeaderAccountButtonPlaceholder() {
+export function HeaderControlsPlaceholder() {
   return (
-    <div
-      className="flex h-[42px] w-[68px] shrink-0 items-center justify-center gap-2 rounded-md border border-border bg-card px-2 py-1.5"
-      aria-hidden
-    >
-      <span className={cn("size-7 shrink-0 rounded-full", PULSE_CHIP)} />
-      <span className={cn("size-3.5 shrink-0 rounded-sm", PULSE_CHIP)} />
+    <div className="flex shrink-0 items-center gap-3" aria-hidden>
+      <span className={cn(HEADER_CONNECTION_CLASS, "h-3", PULSE_CHIP)} />
+      <div className={HEADER_ACCOUNT_BUTTON_CLASS}>
+        <span className={cn("size-7 shrink-0 rounded-full", PULSE_CHIP)} />
+        <span className={cn(HEADER_ACCOUNT_NAME_CLASS, "h-3", PULSE_CHIP)} />
+        <span className={cn("size-3.5 shrink-0 rounded-sm", PULSE_CHIP)} />
+      </div>
     </div>
   );
 }

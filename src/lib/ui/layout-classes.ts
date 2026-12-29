@@ -21,8 +21,11 @@ export const TABLE_SCROLL_WRAPPER_CLASS = "min-w-0 max-w-full overflow-x-auto";
 /** Major section grid gap (pair cards, two-column layouts). */
 export const SECTION_GRID_GAP_CLASS = "gap-8";
 
-/** Account menu trigger in analytics header (avatar + chevron, no name on narrow viewports). */
-export const HEADER_ACCOUNT_BUTTON_SKELETON_CLASS = "h-9 w-[4.25rem] shrink-0 rounded-md";
+/** Keep the header controls aligned while the session and profile load. */
+export const HEADER_CONNECTION_CLASS = "hidden w-36 items-center gap-1.5 sm:flex";
+export const HEADER_ACCOUNT_BUTTON_CLASS =
+  "flex shrink-0 items-center gap-2 rounded-md border border-border bg-card px-2 py-1.5";
+export const HEADER_ACCOUNT_NAME_CLASS = "hidden w-[120px] md:inline-block";
 
 /** Mobile section nav chip — matches `py-1` + `text-xs` + border. */
 export const MOBILE_NAV_CHIP_SKELETON_CLASS = "h-[26px] w-[4.5rem] shrink-0 rounded-md border border-transparent";
